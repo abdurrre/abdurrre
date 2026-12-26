@@ -1,11 +1,11 @@
 <h1 align="center">Hi there, I'm Abdur Rochman Azis 👋</h1>
-<h3 align="center">Mathematics Student at Universitas Jenderal Soedirman | Passionate about AI Engineering, Data Science & Web Development</h3>
+<h3 align="center">Final-Year Mathematics Student at UNSOED | AI Engineering & Data Science</h3>
 
 <p align="center">
   <a href="https://abdur-portofolio.vercel.app/" target="_blank">
     <img src="https://img.shields.io/badge/Portfolio-Visit_My_Web-005571?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio" />
   </a>
-  <a href="https://linkedin.com/in/abdur-rochman-azis-a541763a4" target="_blank">
+  <a href="https://linkedin.com/in/abdur-rochman-azis" target="_blank">
     <img src="https://img.shields.io/badge/LinkedIn-Connect-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
   </a>
 </p>
@@ -14,23 +14,37 @@
 
 ### About Me
 
-- **Currently working on:** My thesis focusing on forecasting the IHSG and IDR exchange rates using a Multivariate LSTM model.
-- **Deepening my skills in:** Data preprocessing, predictive modeling, and building dynamic web applications.
-- **Previous experience:** Completed a Data Analyst internship at the Department of Manpower, Cooperatives, and SMEs (Banyumas Regency) & worked as a Linear Algebra Tutorial Assistant.
-- **Education:** Mathematics at Universitas Jenderal Soedirman.
-- **Ask me about:** Python, Data Analysis, Machine Learning (Logistic Growth Models, Fuzzy Tsukamoto), and Math.
-- **How to reach me:** [abdure040818@gmail.com](mailto:abdure040818@gmail.com)
+- **Currently working on:** Finalizing my undergraduate thesis on **Credit Risk Classification Using the Random Forest Algorithm** (32,581 records, leak-free preprocessing, SMOTE, Recall-focused evaluation).
+- **Focus areas:** AI Engineering, Machine Learning Pipelines, NLP/LLM Applications, RAG-based AI Agents, and Time Series Forecasting.
+- **Recent programs:** Graduate of **Coding Camp 2026 powered by DBS Foundation** (AI Engineer Path — Avg. Score: 90.50/100, Capstone: 95/100), **IBM SkillsBuild × Hacktiv8** (IT – AI Agent for Programming — 91.75/100), and **Microsoft Elevate Training Center** (Fabric & Azure Gen AI).
+- **Previous experience:** Administrative Data Intern at **Dinas Tenaga Kerja, Koperasi, dan UKM Kabupaten Banyumas** & Linear Algebra Teaching Assistant at **Universitas Jenderal Soedirman**.
+- **Education:** B.S. in Mathematics, Universitas Jenderal Soedirman (GPA: **3.79/4.00**).
+- **How to reach me:** [abdur.azis@mhs.unsoed.ac.id](mailto:abdur.azis@mhs.unsoed.ac.id)
 
 ---
 
 ### Tech Stack & Tools
 
+**AI / ML & Data**
 <p align="left">
   <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python" />
+  <img src="https://img.shields.io/badge/Scikit--Learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white" alt="Scikit-Learn" />
+  <img src="https://img.shields.io/badge/TensorFlow-FF6F00?style=for-the-badge&logo=tensorflow&logoColor=white" alt="TensorFlow" />
+  <img src="https://img.shields.io/badge/PyTorch-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white" alt="PyTorch" />
   <img src="https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white" alt="Pandas" />
-  <img src="https://img.shields.io/badge/Jupyter-F37626?style=for-the-badge&logo=jupyter&logoColor=white" alt="Jupyter" />
-  <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" alt="HTML" />
-  <img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white" alt="CSS" />
+  <img src="https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white" alt="NumPy" />
+  <img src="https://img.shields.io/badge/Langflow-RAG%20%26%20Agents-5C4EE5?style=for-the-badge" alt="Langflow" />
+</p>
+
+**Backend, Web & Cloud**
+<p align="left">
+  <img src="https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white" alt="FastAPI" />
+  <img src="https://img.shields.io/badge/React-61DAFB?style=for-the-badge&logo=react&logoColor=black" alt="React" />
+  <img src="https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white" alt="Next.js" />
+  <img src="https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white" alt="Tailwind CSS" />
+  <img src="https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white" alt="MySQL" />
+  <img src="https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white" alt="C++" />
+  <img src="https://img.shields.io/badge/Microsoft_Azure-0078D4?style=for-the-badge&logo=microsoftazure&logoColor=white" alt="Azure" />
   <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" alt="Git" />
 </p>
 
@@ -38,10 +52,11 @@
 
 ### Highlighted Projects
 
-* **Labor Data Analysis:** Analyzed labor data from 924,757 residents in Banyumas Regency to determine the relationship between education levels and job types.
-* **Supplier Decision Support System:** Developed a DSS to select the best supplier utilizing Fuzzy Tsukamoto logic.
-* **Coconut Sugar Production Prediction:** Conducted a quantitative study to predict maximum production capacity using a Logistic Growth Model.
-* **Gamified To-Do List:** Built a command-line based task management application incorporating gamification concepts.
+- **[SkillPath AI: Career Diagnostic System](https://github.com/abdurrre/career-diagnostic-system)** *(DBS Capstone `CC26-PSU245` — 95/100)* — Full-stack NLP platform (`FastAPI`, `TensorFlow/Keras`, `NER`, `Llama 3`, `React 19`, `Express v5`, `MySQL`) that scans PDF resumes, computes IT role match scores, maps skill gaps, and integrates a context-aware chatbot.
+- **Credit Risk Classification Using Random Forest (Thesis)** — End-to-end credit risk classification pipeline on 32,581 observations using `Scikit-learn`, `SMOTE`, and `Joblib` with leak-free preprocessing, focused on maximizing Recall.
+- **Onboarding Buddy System – RAG AI Agent** *(IBM SkillsBuild Capstone — 91.75/100)* — Retrieval-Augmented Generation onboarding assistant built with `Langflow`, `Astra DB`, and `Gemini API` (`gemini-embedding-001`) to answer new-hire queries grounded in internal SOP documents.
+- **Multivariate Time Series Forecasting: IHSG & USD/IDR** — Deep learning model using Stacked LSTM to capture dynamic relationships between the Jakarta Composite Index (IHSG) and the USD/IDR exchange rate.
+- **Banyumas Workforce Mapping** — Correspondence analysis on demographic data of 924,757 residents identifying 3 critical education-employment mismatches.
 
 ---
 
