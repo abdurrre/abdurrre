@@ -18,7 +18,7 @@
 - **Focus areas:** AI Engineering, Machine Learning Pipelines, NLP/LLM Applications, RAG-based AI Agents, and Time Series Forecasting.
 - **Recent programs:** Graduate of **Coding Camp 2026 powered by DBS Foundation** (AI Engineer Path — Avg. Score: 90.50/100, Capstone: 95/100), **IBM SkillsBuild × Hacktiv8** (IT – AI Agent for Programming — 91.75/100), and **Microsoft Elevate Training Center** (Fabric & Azure Gen AI).
 - **Previous experience:** Administrative Data Intern at **Dinas Tenaga Kerja, Koperasi, dan UKM Kabupaten Banyumas** & Linear Algebra Teaching Assistant at **Universitas Jenderal Soedirman**.
-- **Education:** B.S. in Mathematics, Universitas Jenderal Soedirman (GPA: **3.79/4.00**).
+- **Education:** B.S. in Mathematics, Universitas Jenderal Soedirman (GPA: **3.82/4.00**).
 - **How to reach me:** [abdur.azis@mhs.unsoed.ac.id](mailto:abdur.azis@mhs.unsoed.ac.id)
 
 ---
